@@ -1,5 +1,49 @@
 [
   {
+    "name": "Temporary category verification",
+    "description": "",
+    "price": 1,
+    "category": "western-wear",
+    "subcategory": "korean-wear",
+    "modelName": "",
+    "modelNumber": "",
+    "modelDetails": "",
+    "images": [
+      "https://raw.githubusercontent.com/zonemyfashion2026-boop/Store-inages/main/products/1796094982374-category-jeans.webp"
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 0
+      },
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      },
+      {
+        "size": "XXL",
+        "stock": 0
+      }
+    ],
+    "featured": false,
+    "active": true,
+    "id": "15a1db9c-69e1-4e39-9eeb-011c01c9e9bf",
+    "code": "WW001",
+    "createdAt": "2026-12-01T03:16:24.181Z"
+  },
+  {
     "name": "Test 4",
     "description": "",
     "price": 599,
